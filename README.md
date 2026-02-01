@@ -15,7 +15,7 @@
 ,
 <a href="https://pinpoint3d.online"><strong>Feng Zheng</strong></a>
 </p>
-<!-- <h2 align="center">ICLR 2024</h2> -->
+<h2 align="center">ICRA 2026</h2>
 <h3 align="center"><a href="https://arxiv.org/abs/2509.25970">Paper</a> | <a href="https://pinpoint3d.online">Project Webpage</a></h3>
 </p>
 <p align="center">
@@ -116,6 +116,7 @@ url={https://arxiv.org/abs/2509.25970},
 }
 
 ```
+
 
 
 
